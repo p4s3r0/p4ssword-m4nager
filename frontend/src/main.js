@@ -4,7 +4,7 @@ import VueCryptojs from "vue-cryptojs";
 import App from "./App.vue";
 import data from "../package.json";
 import PrimeVue from "primevue/config";
-import Aura from "@primevue/themes/aura";
+import Aura from "@primeuix/themes/aura";
 import "primeicons/primeicons.css";
 import "@/styles/core.scss";
 import ToastService from 'primevue/toastservice';
